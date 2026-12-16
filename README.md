@@ -296,6 +296,6 @@ In active development. The app is not published on Google Play. Status as of Dec
 
 The application, its source code and its design belong to a private commercial project. This documentation is published for portfolio purposes only and does not grant any right to reuse them.
 
-I am happy to discuss the architecture and technical decisions in an interview, within the limits of client confidentiality.
+
 
 **Luka Mikac**
